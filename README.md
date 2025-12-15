@@ -14,7 +14,7 @@ Aspiring Cloud Security Engineer with hands-on learning in AWS and Linux, focuse
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| Conecting intermediete divices to End device          | <a href="https://github.com/AbdiFitaah/NetworkBasics"> Connecting </a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
 | Security Automation with Shuffle SOAR         | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
